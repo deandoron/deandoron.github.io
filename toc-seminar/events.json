@@ -233,13 +233,13 @@
       "allDay": false
     },
     {
-      "title": "",
+      "title": "An adversarial theory of approximate quantum error correction",
       "speaker": "Dor Elimelech",
       "affiliation": "University of Maryland",
       "start": "2026-12-15T10:00:00Z",
       "end": "2026-12-15T11:00:00Z",
       "location": "Building 37, Room 201",
-      "abstract": "",
+      "abstract": "As in the classical world, there are two main approaches to protecting quantum information from noise. The information-theoretic approach tailors encoding and decoding protocols to a specific quantum channel. The adversarial approach instead specifies the type and severity of errors and requires exact recovery for every channel consistent with those constraints, providing robustness to uncertainty in the noise model. Approximate quantum error correction (AQEC) allows the small recovery errors that are generally unavoidable in physical devices. This necessary relaxation also enables regimes beyond the reach of exact correction. Yet AQEC has developed overwhelmingly around individual channels, reflecting the prevailing view that the mathematical structure underlying the adversarial theory of exact correction cannot survive this relaxation. In this talk, I will overturn that conclusion and lay the foundations for an adversarial theory of AQEC, combining robustness to uncertain noise with a more physically realistic notion of recovery and opening new possibilities for quantum code design.",
       "allDay": false
     },
     {
