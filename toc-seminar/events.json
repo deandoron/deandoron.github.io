@@ -264,6 +264,16 @@
     },
     {
       "title": "",
+      "speaker": "Itai Boneh",
+      "affiliation": "University of Wrocław",
+      "start": "2027-01-04T12:00:00Z",
+      "end": "2027-01-04T13:00:00Z",
+      "location": "Building 37, Room 201",
+      "abstract": "",
+      "allDay": false
+    },
+    {
+      "title": "",
       "speaker": "Tal Yankovitz",
       "affiliation": "U of Toronto",
       "start": "2027-01-05T10:00:00Z",
