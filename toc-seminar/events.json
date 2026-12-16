@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "source": "manual-export",
   "events": [
     {
@@ -243,13 +243,13 @@
       "allDay": false
     },
     {
-      "title": "",
+      "title": "Exponential Correlation Bounds for Polynomials",
       "speaker": "Avishay Tal",
       "affiliation": "UC Berkeley",
       "start": "2026-12-22T10:00:00Z",
       "end": "2026-12-22T11:00:00Z",
       "location": "Building 37, Room 201",
-      "abstract": "",
+      "abstract": "We prove that the XOR of k majorities on disjoint blocks of \\ell bits has correlation at most (4d/sqrt(\\ell))^k with every Boolean-valued degree-d polynomial over an arbitrary field. This nearly tight result gives an explicit function on n bits with correlation exp(-Omega(n/d^2)) with every Boolean-valued degree-d polynomial. By known techniques, we obtain explicit pseudorandom generators that fool such polynomials on n Boolean inputs with seed length d^2 polylog(n). The correlation and the generator extend to small AC0[q] circuits, for every fixed prime power q. These results resolve several long-standing questions in circuit complexity and pseudorandomness.\n\nBased on joint work with Eshan Chattopadhyay, Pooya Hatami, Chin Ho Lee, Shachar Lovett, and Emanuele Viola",
       "allDay": false
     },
     {
