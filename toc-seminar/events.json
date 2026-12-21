@@ -253,13 +253,13 @@
       "allDay": false
     },
     {
-      "title": "",
+      "title": "The Power and Limits of Reasoning with Parity",
       "speaker": "Dmitry Itsykson",
       "affiliation": "BGU",
       "start": "2026-12-29T10:00:00Z",
       "end": "2026-12-29T11:00:00Z",
       "location": "Building 37, Room 201",
-      "abstract": "",
+      "abstract": "How difficult is it to prove that a Boolean formula has no satisfying assignment? The answer strongly depends on what kinds of reasoning we allow. Consider an inconsistent system of linear equations over the two-element field. Its inconsistency can be easily established by Gaussian elimination. Yet the Boolean encodings of some of these systems require exponentially long proofs in resolution, a proof system underlying modern SAT solvers.\n\nEach line of a resolution proof is a clause, that is, a disjunction of literals. Remarkably, these formulas remain hard even in the much stronger AC⁰-Frege proof systems, where individual proof lines can be arbitrary Boolean formulas of constant depth using AND, OR, and NOT gates.\n\nWhat happens if we also allow reasoning with parity? We will first consider resolution over parities, an extension of resolution that allows us to reason directly with linear equations modulo 2. I will discuss recent progress, including nearly optimal exponential lower bounds for proofs of bounded depth, and explain some of the ideas behind these results.\n\nFinally, I will briefly mention a recent breakthrough that resolves a longstanding open problem in proof complexity by establishing superpolynomial lower bounds for AC⁰[2]-Frege, the extension of AC⁰-Frege that also allows parity gates.\n\nNo prior knowledge of proof complexity is required.",
       "allDay": false
     },
     {
