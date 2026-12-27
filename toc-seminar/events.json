@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "source": "manual-export",
   "events": [
     {
@@ -273,13 +273,13 @@
       "allDay": false
     },
     {
-      "title": "",
+      "title": "Error-Correcting Codes in Theory: Locality, Interactive Protocols, and Pseudorandomness",
       "speaker": "Tal Yankovitz",
       "affiliation": "U of Toronto",
       "start": "2027-01-05T10:00:00Z",
       "end": "2027-01-05T11:00:00Z",
       "location": "Building 37, Room 201",
-      "abstract": "",
+      "abstract": "A classical question in coding theory is how much redundancy is needed to correct a given fraction of errors. Now suppose that we wish to recover only a single symbol of the original message. Can we do so by reading only a small part of the corrupted codeword? Codes that allow this are called locally decodable codes (LDCs) and have numerous applications in complexity theory, cryptography, data structures, and distributed storage.\n\nIn this talk, we will see several results in coding theory, with a focus on locally decodable codes. I will present the first construction of LDCs that simultaneously achieve constant information rate, tolerate a constant fraction of errors, and admit local decoding with only a polylogarithmic number of queries over a subexponential alphabet. We will then discuss related notions and results, including lower bounds for locally correctable codes and constructions of relaxed locally correctable codes.\n\nThe talk will also touch upon two other notions--tree codes and hitting set generators for low-degree polynomials over the binary field. Tree codes are motivated by the problem of simulating interactive protocols over noisy channels. Hitting set generators are closely related to pseudorandom generators for the same class of polynomials and are tightly connected to coding theory. We will see constructions with nearly optimal density and seed length.",
       "allDay": false
     },
     {
