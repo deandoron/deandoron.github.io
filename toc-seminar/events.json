@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-30",
   "source": "manual-export",
   "events": [
     {
@@ -263,13 +263,13 @@
       "allDay": false
     },
     {
-      "title": "",
+      "title": "Dynamic Lempel-Ziv 77",
       "speaker": "Itai Boneh",
       "affiliation": "University of Wrocław",
       "start": "2027-01-04T12:00:00Z",
       "end": "2027-01-04T13:00:00Z",
       "location": "Building 37, Room 201",
-      "abstract": "",
+      "abstract": "Lempel-Ziv 77 (LZ77) is a widely used string compression scheme. Given a string S of length n, it has been known for decades how to compute LZ(S), the LZ77 factorization of S, in O(n) time. We study the problem of dynamically maintaining LZ(S) as S undergoes local updates: character insertions, deletions, and substitutions. We show that a data structure supporting random access to LZ(S) in Õ(1) time can be maintained in Õ(n^(2/3)) time per update. Furthermore, we show that, under the Orthogonal Vectors Hypothesis, this update time cannot be improved by a polynomial factor.\n\nOur data structure is also compressed, using only Õ(z) space, where z is the current size of LZ(S). At the heart of this space bound lies a new combinatorial result of independent interest, establishing a previously unknown relationship between two well-studied measures of string compressibility.\n\nBased on joint work with Dvir Fried, Shay Golan, and Matan Kraus",
       "allDay": false
     },
     {
